@@ -32,12 +32,3 @@ node --experimental-sqlite index.js
 
 ---
 
-## Для розробки (два термінали)
-
-```bash
-# Термінал 1 — сервер
-cd server && npm install && npm run dev
-
-# Термінал 2 — фронтенд з hot reload
-npm run dev  # → http://localhost:5173
-```
